@@ -1,1 +1,1 @@
-Welcome to data analysis discussion page
+Welcome to data analysis discussion page! Click on Edit button to add your comments.
