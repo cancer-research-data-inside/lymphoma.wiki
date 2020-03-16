@@ -1,1 +1,1 @@
-Welcome medical professionals!
+Welcome medical professionals! Click on Edit button to add your comments.
